@@ -1,0 +1,23 @@
+/* Ensure the body takes up the full height of the screen */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* This wraps the main content to stretch the layout */
+.container {
+    flex: 1;
+}
+
+/* Flexbox layout to push footer to the bottom */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Footer styling */
+#footer {
+    margin-top: auto;
+    background-color: #f8f9fa;
+    padding: 10px 0;
+}
