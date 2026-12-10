@@ -3,15 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register User</title>
+    <title>Register — N:Album Store</title>
     <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <style>
-        .form-container {
-            max-width: 500px;
-            margin: 50px auto;
-        }
-    </style>
     <script>
         // JavaScript for client-side validation
         function validateForm() {
@@ -90,33 +84,32 @@
         }
     }
     ?>
-    <div class="container">
-        <div class="form-container">
-            <div class="card shadow p-4">
-                <h3 class="text-center mb-4">Register to N:Album</h3>
-                <form method="POST" onsubmit="return validateForm()">
-                    <div class="form-group">
-                        <label for="name">Full Name</label>
-                        <input type="text" class="form-control" id="name" name="name" placeholder="Enter full name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email address</label>
-                        <input type="email" class="form-control" id="email" name="email" placeholder="Enter email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="password">Password</label>
-                        <input type="password" class="form-control" id="password" name="password" placeholder="Enter password" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="confirm-password">Confirm Password</label>
-                        <input type="password" class="form-control" id="confirm-password" name="confirm_password" placeholder="Confirm password" required>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-block">Register</button>
-                    <div class="text-center mt-3">
-                        <a href="login.php">Already have an account? Login here</a>
-                    </div>
-                </form>
-            </div>
+    <div class="container py-4">
+        <div class="auth-card">
+            <h3 class="text-center mb-1">Create an account</h3>
+            <p class="text-muted text-center mb-4">Join N:Album Store to start shopping</p>
+            <form method="POST" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Enter full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" class="form-control" id="password" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" class="form-control" id="confirm-password" name="confirm_password" placeholder="Confirm password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block mt-4">Create Account</button>
+                <div class="text-center mt-3">
+                    <small class="text-muted">Already have an account? <a href="login.php">Sign in</a></small>
+                </div>
+            </form>
         </div>
     </div>
     <?php include("footer.php"); ?>

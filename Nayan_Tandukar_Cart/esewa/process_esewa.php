@@ -1,14 +1,6 @@
 <?php
 session_start();
-$host = 'localhost';
-$user = 'root';
-$password = ''; // Replace with your DB password
-$database = 'ecomm'; // Replace with your DB name
-
-$conn = new mysqli($host, $user, $password, $database);
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
+require_once __DIR__ . '/../connection.php';
 
 // eSewa Test Credentials
 define('ESEWA_MERCHANT_ID', 'EPAYTEST');
